@@ -1,0 +1,21 @@
+{
+  "name": "zodiac-mandate-template",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "format": "prettier --write .",
+    "init": "zodiac init",
+    "pull": "zodiac pull-org",
+    "check": "tsc --noEmit && zodiac mandate push --dry-run",
+    "push": "zodiac pull-org && zodiac mandate push",
+    "list": "zodiac mandate list"
+  },
+  "dependencies": {
+    "@zodiaceco/sdk": "file:../zodiac-os-sdk"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "prettier": "^3.6.2",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "strict": true,
+    // Respect package.json `exports` subpaths (required for @zodiaceco/sdk/cli/config).
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "typeRoots": ["./node_modules/@types"],
+    "lib": ["ES2023"]
+  },
+  "include": ["mandates/**/*", "zodiac.config.ts", ".zodiac/**/*"]
+}
