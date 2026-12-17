@@ -10,12 +10,12 @@
     "push": "zodiac pull-org && zodiac mandate push",
     "list": "zodiac mandate list"
   },
-  "dependencies": {
-    "@zodiaceco/sdk": "file:../zodiac-os-sdk"
-  },
   "devDependencies": {
     "@types/node": "^22",
     "prettier": "^3.6.2",
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@zodiaceco/sdk": "^2.14.0"
   }
 }
